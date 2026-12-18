@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10151b">
+  <title>Li-Fi Laboratuvarı · STM32</title>
+  <link rel="icon" href="./src/ui/mark.svg">
+  <link rel="stylesheet" href="./src/ui/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><img src="./src/ui/mark.svg" alt=""><strong>Li-Fi Laboratuvarı</strong><span>STM32</span></div>
+  <nav><button class="chosen" id="sim"><i data-icon="box"></i>Simülasyon</button><button id="guide"><i data-icon="list"></i>Kurulum rehberi</button></nav>
+  <div class="actions">
+    <button id="docs"><i data-icon="book"></i><span>Belgeler</span><i data-icon="down"></i></button>
+    <button id="reset" class="icon" title="Varsayılana sıfırla" aria-label="Varsayılana sıfırla"><i data-icon="reset"></i></button>
+  </div>
+  <div id="docMenu" class="menu" hidden></div>
+</header>
+<main>
+  <section id="stage" aria-label="Üç boyutlu devre sahnesi">
+    <canvas id="world"></canvas>
+    <div class="tag" id="txTag"><b>Verici</b></div><div class="tag" id="rxTag"><b>Alıcı</b></div>
+    <div id="dimension"><span>15 cm</span></div>
+    <div id="markers"></div>
+    <div id="top">
+      <button class="glass" id="camera"><i data-icon="camera"></i><span>Genel bakış</span><i data-icon="down"></i></button>
+      <div class="menu" id="cameras" hidden></div>
+      <div class="toggles glass">
+        <label title="940 nm ışık çıplak gözle görünmez"><i data-icon="scan"></i>Kızılötesi kamera<span class="wide"> görünümü</span><input type="checkbox" id="ir"></label>
+        <label><i data-icon="scope"></i>Ölçüm aletleri<input type="checkbox" id="instruments" checked></label>
+        <label><i data-icon="slow"></i>Yavaş çekim<input type="checkbox" id="slow"></label>
+      </div>
+    </div>
+    <div class="glass" id="playback" hidden>
+      <output id="bit"></output>
+      <button id="pause">Duraklat</button>
+      <button id="step" title="Sonraki yarım bit" aria-label="Sonraki yarım bit"><i data-icon="right"></i></button>
+    </div>
+    <div id="tools" class="glass">
+      <button title="Yakınlaştır" aria-label="Yakınlaştır" id="plus"><i data-icon="plus"></i></button>
+      <button title="Uzaklaştır" aria-label="Uzaklaştır" id="minus"><i data-icon="minus"></i></button>
+      <button title="Görünümü ortala" aria-label="Görünümü ortala" id="center"><i data-icon="focus"></i></button>
+      <button title="Tam ekran" aria-label="Tam ekran" id="expand"><i data-icon="expand"></i></button>
+    </div>
+    <div class="settings glass">
+      <label><i data-icon="ruler"></i>Mesafe<input aria-label="Mesafe" id="distance" type="range" min="15" max="50" value="15"><output for="distance">15 cm</output></label>
+      <label title="0 lx karanlık · 400 lx sınıf · 1.500 lx pencere önü · 10.000 lx ve üzeri gün ışığı"><i data-icon="sun"></i>Ortam ışığı<input aria-label="Ortam ışığı" id="ambient" type="range" min="0" max="12000" step="25" value="400"><output for="ambient">400 lx</output></label>
+      <label id="shieldLabel">Işık siperi<input type="checkbox" id="shield" checked></label>
+    </div>
+    <div id="help"><i data-icon="mouse"></i> Sürükle · Döndür <span></span> Tekerlek · Yakınlaştır</div>
+    <div id="tooltip" hidden></div>
+    <div id="loading"><img src="./src/ui/mark.svg" alt="">Devre hazırlanıyor…</div>
+  </section>
+  <aside hidden></aside>
+</main>
+<footer>
+  <div class="dock">
+    <button data-tab="terminal" class="chosen"><i data-icon="terminal"></i>Seri terminal</button>
+    <button data-tab="scope"><i data-icon="scope"></i>Osiloskop</button>
+    <button data-tab="source"><i data-icon="code"></i>Kaynak kod</button>
+    <button data-tab="check"><i data-icon="circuit"></i>Devre kontrolü <span id="faults"></span></button>
+    <div class="spacer"></div>
+    <span id="rate"><i data-icon="wave"></i>10 kbit/s</span>
+    <button id="health"><em></em><span>Bağlantılar doğru</span></button>
+    <button class="icon" id="collapse" title="Paneli aç veya kapat" aria-label="Paneli aç veya kapat"><i data-icon="down"></i></button>
+  </div>
+  <section id="terminal">
+    <article>
+      <div class="title"><b>Verici</b> <small id="txPin"></small><span class="spacer"></span><button data-clear="tx" title="Verici çıktısını temizle" aria-label="Verici çıktısını temizle"><i data-icon="trash"></i></button></div>
+      <div id="txLog" class="log" role="log"></div>
+      <form><input id="message" autocomplete="off" placeholder="Mesaj yazın (en az 10 karakter)" aria-label="Gönderilecek mesaj"><button class="primary"><i data-icon="send"></i>Gönder</button></form>
+    </article>
+    <article>
+      <div class="title"><b>Alıcı</b> <small id="rxPin"></small><span class="spacer"></span><button data-clear="rx" title="Alıcı çıktısını temizle" aria-label="Alıcı çıktısını temizle"><i data-icon="trash"></i></button></div>
+      <div id="rxLog" aria-label="Alıcı terminali, istatistik için s" class="log" role="log" tabindex="0"></div>
+      <div class="metrics"><span><em></em><strong id="status">Veri bekleniyor</strong></span><span>Alınan <strong id="count">0</strong></span><span>Hatalı paket <strong id="bad">0</strong></span><button id="stats" title="Sinyal istatistikleri (s)"><i data-icon="stats"></i>İstatistik</button></div>
+    </article>
+  </section>
+  <section hidden id="scope">
+    <div id="channels"></div>
+    <div id="plot"><canvas></canvas></div>
+    <div id="scales">
+      <label>Zaman / bölüm<select id="time"></select></label>
+      <label>Gerilim / bölüm<select id="volts"></select></label>
+      <label>Çerçeve konumu<input id="offset" type="range" value="0" min="0" max="100"></label>
+      <label>Filtre öncesi ve sonrasını karşılaştır<input id="compare" type="checkbox"></label>
+      <button class="primary" id="test"><i data-icon="play"></i>Test gönder</button>
+    </div>
+  </section>
+  <section hidden id="source">
+    <div class="row sourceTools">
+      <form><input id="codeMessage" aria-label="Kod izlerken gönderilecek mesaj" placeholder="Mesaj veya /test" autocomplete="off"><button class="primary"><i data-icon="send"></i>Gönder</button></form>
+      <button id="codeTest"><i data-icon="play"></i>Test gönder</button>
+      <small>Simülasyon · Kesme ve ana döngü adımları</small>
+    </div>
+    <div id="processors"></div>
+  </section>
+  <section hidden id="check"></section>
+</footer>
+<dialog><div class="dialogHead"><h2></h2><button class="icon" aria-label="Kapat"><i data-icon="close"></i></button></div><div class="body"></div></dialog>
+<script type="module" src="./src/main.js"></script>
+</body></html>

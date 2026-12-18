@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NUCLEO-L011K4 · Kart inceleme</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin:0; font: 14px system-ui,sans-serif; color:#18314b; background:#eef0f4 }
+    canvas { display:block; width:100vw; height:100dvh }
+    nav, aside { position:fixed; background:#fffffff2; border:1px solid #16366c19;
+      border-radius:14px; box-shadow:0 5px 25px #1f335212; padding:6px }
+    nav { top:16px; left:50%; transform:translateX(-50%); display:flex; gap:4px; align-items:center;
+      justify-content:center; width:max-content; max-width:96vw; flex-wrap:wrap }
+    strong { padding:0 10px; font-size:13px; letter-spacing:.03em }
+    button { border:none; font:inherit; background:transparent; color:inherit;
+      padding:8px 12px; border-radius:9px; cursor:pointer }
+    button:hover { background:#e0eafa }
+    button[aria-pressed=true] { background:#1b4987; color:white }
+    [data-led]::before { content:""; display:inline-block; width:8px; height:8px; border-radius:50%;
+      background:#adb8c6; margin-right:7px }
+    [data-led][aria-pressed=true]::before { background:var(--color); box-shadow:0 0 6px var(--color) }
+    aside { bottom:20px; left:20px; max-width:min(370px,90vw); padding:15px 18px; line-height:1.5 }
+    aside strong { padding:0 }
+    aside p { margin:4px 0 0 }
+    @media(max-width:800px) { nav strong { display:none } button {padding:6px} }
+  </style>
+</head>
+<body>
+  <nav aria-label="Kart kontrolleri">
+    <strong>NUCLEO-L011K4</strong>
+    <button data-view="top">Üst</button>
+    <button data-view="photo">Fotoğraf açısı</button>
+    <button data-view="macro">MCU yakın plan</button>
+    <button data-view="usb">USB</button>
+    <button data-view="bottom">Alt</button>
+    <button data-led="LD1" style="--color:#72ff8d">LD1</button>
+    <button data-led="LD2" style="--color:#ff5757">LD2</button>
+    <button data-led="LD3" style="--color:#72ff8d">LD3</button>
+    <button id="bridge" aria-pressed="true">Köprü</button>
+  </nav>
+  <aside hidden><strong></strong><p></p></aside>
+  <script type="module" src="./nucleo.js"></script>
+</body>
+</html>

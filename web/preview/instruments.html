@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:," />
+  <title>Li-Fi laboratuvarı · Ölçü aletleri</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #202830;
+      color: white;
+      font: 14px system-ui;
+    }
+    canvas {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+    }
+    nav {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 6px;
+      padding: 7px;
+      background: #101721e6;
+      border: 1px solid #ffffff40;
+      border-radius: 13px;
+      max-width: 96vw;
+      overflow: auto;
+    }
+    button,
+    select {
+      background: #354357;
+      border: 0;
+      color: white;
+      border-radius: 7px;
+      padding: 9px 12px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    button:hover,
+    select:hover {
+      background: #526780;
+    }
+  </style>
+  <canvas></canvas>
+  <nav>
+    <select aria-label="Görünüm"></select>
+    <button id="dc">20 V ⎓</button><button id="ohm">20 kΩ</button> <button id="over">Taşma</button
+    ><button id="icons">LCD testi</button> <button id="wave">Manchester</button><button id="run">Durdur</button>
+    <button id="measure">Ölçümler</button>
+  </nav>
+  <script type="module" src="./instruments.js"></script>
+</html>

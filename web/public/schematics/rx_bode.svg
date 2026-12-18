@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round"><title id="t">Alıcı  /  Bode genlik eğrileri</title><desc id="d">Küçük işaret analizi   •   TIA için 0 dB referansı 22 kΩ, gerilim oranları için 1 V/V</desc>
+<rect x="0" y="0" width="1600" height="1000" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<rect x="58" y="50" width="10" height="84" fill="#087366" stroke="#087366" stroke-width="0"/>
+<text x="91" y="82" text-anchor="start" font-size="41" font-weight="700" fill="#142c42" >Alıcı  /  Bode genlik eğrileri</text>
+<text x="91" y="129" text-anchor="start" font-size="25" font-weight="400" fill="#435e72" >Küçük işaret analizi   •   TIA için 0 dB referansı 22 kΩ, gerilim oranları için 1 V/V</text>
+<text x="1530" y="79" text-anchor="end" font-size="23" font-weight="700" fill="#087366" letter-spacing="1.6">RX   /   AC ANALİZİ</text>
+<text x="1530" y="128" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >ngspice 47   /   27 °C</text>
+<path d="M58 163H1530" stroke="#9bb0bf" stroke-width="1.5" fill="none" />
+<path d="M151 212h43" stroke="#185b9b" stroke-width="5" fill="none" />
+<text x="211" y="220" text-anchor="start" font-size="24" font-weight="700" fill="#185b9b" >TIA_OUT / (I_ph × 22 kΩ)</text>
+<path d="M585 212h43" stroke="#b74913" stroke-width="5" fill="none" />
+<text x="645" y="220" text-anchor="start" font-size="24" font-weight="700" fill="#b74913" >HPF / TIA_OUT</text>
+<path d="M930 212h43" stroke="#7243b2" stroke-width="5" fill="none" />
+<text x="990" y="220" text-anchor="start" font-size="24" font-weight="700" fill="#7243b2" >U2A kazancı</text>
+<text x="1530" y="220" text-anchor="end" font-size="23" font-weight="700" fill="#435e72" >Genlik (dB)</text>
+<rect x="151" y="255" width="1379" height="608" fill="#f8fbfd" stroke="#cbd8e1" stroke-width="1.6"/>
+<path d="M220.1867273367717 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M260.6583683764024 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M289.3734546735434 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M311.6466059965617 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M329.84509571317415 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M345.2316995299434 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M358.56018201031503 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M370.3167367528048 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M450.020060670105 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M490.4917017097358 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M519.2067880068766 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M541.4799393298949 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M559.6784290465075 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M575.0650328632767 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M588.3935153436485 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M600.1500700861382 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M679.8533940034384 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M720.3250350430691 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M749.04012134021 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M771.3132726632283 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M789.5117623798408 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M804.89836619661 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M818.2268486769817 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M829.9834034194714 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M909.6867273367717 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M950.1583683764024 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M978.8734546735433 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1001.1466059965617 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1019.3450957131741 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1034.7316995299434 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1048.0601820103152 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1059.816736752805 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1139.520060670105 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1179.991701709736 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1208.7067880068769 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1230.979939329895 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1249.1784290465075 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1264.5650328632767 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1277.8935153436485 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1289.6500700861382 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1369.3533940034383 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1409.8250350430692 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1438.5401213402101 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1460.8132726632282 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1479.0117623798408 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1494.39836619661 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1507.7268486769817 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M1519.4834034194714 255V863" stroke="#e1eaf0" stroke-width="1.2" fill="none" />
+<path d="M151.0 255V863" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="151.0" y="902" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >10</text>
+<path d="M380.8333333333333 255V863" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="380.8333333333333" y="902" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >100</text>
+<path d="M610.6666666666666 255V863" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="610.6666666666666" y="902" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >1k</text>
+<path d="M840.5 255V863" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="840.5" y="902" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >10k</text>
+<path d="M1070.3333333333333 255V863" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="1070.3333333333333" y="902" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >100k</text>
+<path d="M1300.1666666666667 255V863" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="1300.1666666666667" y="902" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >1M</text>
+<path d="M1530.0 255V863" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="1530.0" y="902" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >10M</text>
+<path d="M151 863.0H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="871.0" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >−50</text>
+<path d="M151 776.1428571428571H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="784.1428571428571" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >−40</text>
+<path d="M151 689.2857142857143H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="697.2857142857143" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >−30</text>
+<path d="M151 602.4285714285714H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="610.4285714285714" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >−20</text>
+<path d="M151 515.5714285714287H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="523.5714285714287" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >−10</text>
+<path d="M151 428.7142857142857H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="436.7142857142857" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >0</text>
+<path d="M151 341.8571428571429H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="349.8571428571429" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >10</text>
+<path d="M151 255.0H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="263.0" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >20</text>
+<path d="M151 454.8608910519572H1530" stroke="#435e72" stroke-width="1.8" fill="none" stroke-dasharray="9 9"/>
+<path d="M151.00,427.71 263.62,427.64 404.39,427.75 481.96,428.05 608.37,428.60 718.11,428.71 851.99,428.91 899.11,429.21 930.71,429.64 954.27,430.19 973.80,430.88 990.47,431.71 1004.83,432.65 1017.47,433.72 1028.96,434.91 1039.88,436.29 1050.22,437.84 1059.99,439.55 1069.18,441.41 1077.80,443.39 1086.42,445.61 1095.04,448.10 1103.08,450.66 1111.13,453.47 1119.17,456.52 1127.22,459.82 1135.84,463.62 1144.45,467.69 1153.07,472.02 1162.27,476.91 1172.03,482.40 1182.38,488.49 1193.29,495.23 1204.79,502.60 1217.43,511.00 1231.22,520.47 1246.16,531.02 1262.82,543.09 1280.63,556.30 1299.02,570.24 1316.83,584.05 1333.49,597.27 1349.01,609.88 1362.80,621.39 1375.44,632.23 1387.50,642.90 1398.99,653.38 1409.91,663.68 1420.25,673.76 1430.02,683.61 1439.79,693.79 1449.56,704.32 1459.33,715.21 1469.09,726.46 1478.86,738.07 1489.20,750.74 1500.12,764.52 1511.04,778.68 1523.11,794.74 1530.00,804.09 1530.00,804.09" stroke="#185b9b" stroke-width="4" fill="none" />
+<path d="M151.00,680.10 161.34,674.56 172.26,668.44 183.18,662.04 194.67,655.03 206.73,647.39 219.95,638.74 234.89,628.66 251.55,617.12 271.66,602.90 299.24,583.07 358.42,540.43 378.54,526.29 395.20,514.86 409.56,505.30 422.20,497.17 433.70,490.05 444.61,483.58 454.38,478.07 463.57,473.13 472.77,468.47 481.39,464.36 490.00,460.51 498.62,456.94 506.67,453.87 514.71,451.03 522.76,448.44 531.37,445.92 539.99,443.66 548.61,441.65 557.81,439.77 567.00,438.12 576.77,436.61 587.11,435.25 598.60,434.00 610.67,432.93 623.88,431.99 638.82,431.17 656.06,430.47 676.17,429.90 700.88,429.44 733.05,429.10 779.02,428.87 858.31,428.75 1101.36,428.72 1530.00,428.72 1530.00,428.72" stroke="#b74913" stroke-width="4" fill="none" />
+<path d="M151.00,297.41 1073.21,297.29 1130.09,297.04 1165.71,296.65 1191.57,296.14 1212.83,295.49 1230.64,294.70 1246.16,293.79 1260.52,292.70 1274.31,291.41 1288.67,289.82 1321.43,286.04 1328.32,285.59 1334.07,285.46 1338.66,285.58 1343.26,285.95 1347.28,286.53 1351.30,287.37 1354.75,288.32 1358.20,289.51 1361.65,290.95 1365.09,292.64 1368.54,294.59 1371.99,296.79 1376.01,299.68 1380.03,302.89 1384.06,306.39 1388.65,310.71 1393.82,315.91 1400.14,322.64 1408.19,331.60 1422.55,348.06 1436.92,364.40 1447.83,376.44 1457.60,386.86 1467.37,396.93 1477.14,406.65 1487.48,416.61 1498.40,426.76 1509.89,437.11 1521.96,447.65 1530.00,454.52 1530.00,454.52" stroke="#7243b2" stroke-width="4" fill="none" />
+<path d="M503.99641057118447 454.8608910519572V554.8608910519572" stroke="#b74913" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+<circle cx="503.99641057118447" cy="454.8608910519572" r="7" stroke="#b74913" stroke-width="2" fill="#ffffff"/>
+<text x="517.9964105711845" y="553.8608910519572" text-anchor="start" font-size="24" font-weight="700" fill="#b74913" >343,46 Hz</text>
+<path d="M1114.8789971590957 454.8608910519572V554.8608910519572" stroke="#185b9b" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+<circle cx="1114.8789971590957" cy="454.8608910519572" r="7" stroke="#185b9b" stroke-width="2" fill="#ffffff"/>
+<text x="1100.8789971590957" y="553.8608910519572" text-anchor="end" font-size="24" font-weight="700" fill="#185b9b" >156,25 kHz</text>
+<text x="823" y="489.8582857142857" text-anchor="middle" font-size="21" font-weight="700" fill="#435e72" >−3,01 dB</text>
+<text x="771.5500000000001" y="335.3862857142857" text-anchor="middle" font-size="23" font-weight="700" fill="#7243b2" >5,70 V/V   •   15,12 dB</text>
+<text x="151" y="965" text-anchor="start" font-size="24" font-weight="700" fill="#142c42" >Frekans (Hz)</text>
+<text x="1530" y="965" text-anchor="end" font-size="24" font-weight="400" fill="#435e72" >U2A giriş ve çıkış gerilimleri Vmid’e göre ölçüldü.</text>
+</svg>

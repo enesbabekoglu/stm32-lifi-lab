@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dizüstü · Li-Fi laboratuvarı</title>
+    <link rel="icon" href="data:," />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #171c24;
+        color: white;
+        font: 14px system-ui;
+      }
+      canvas {
+        display: block;
+        width: 100vw;
+        height: 100dvh;
+      }
+      nav {
+        position: fixed;
+        bottom: 18px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+        width: max-content;
+        max-width: 94%;
+        padding: 7px;
+        border-radius: 14px;
+        background: #151b23f2;
+        box-shadow: 0 4px 20px #0004;
+      }
+      button,
+      select {
+        background: #29323f;
+        color: inherit;
+        border: 0;
+        padding: 9px 12px;
+        border-radius: 8px;
+        cursor: pointer;
+        font: inherit;
+      }
+      button:hover {
+        background: #3a4657;
+      }
+      [aria-pressed='true'] {
+        background: #64d9d2;
+        color: #0d272c;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas aria-label="Verici ve alıcı dizüstü bilgisayarları"></canvas>
+    <nav><select aria-label="Kamera"></select></nav>
+    <script type="module" src="./laptop.js"></script>
+  </body>
+</html>

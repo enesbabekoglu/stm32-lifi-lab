@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round"><title id="t">Verici  /  LED akımı</title><desc id="d">D12 / PB4 sürme gerilimi ve TSAL6200 akımı   •   Manchester 10 kbit/s</desc>
+<rect x="0" y="0" width="1600" height="1000" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<rect x="58" y="50" width="10" height="84" fill="#087366" stroke="#087366" stroke-width="0"/>
+<text x="91" y="82" text-anchor="start" font-size="41" font-weight="700" fill="#142c42" >Verici  /  LED akımı</text>
+<text x="91" y="129" text-anchor="start" font-size="25" font-weight="400" fill="#435e72" >D12 / PB4 sürme gerilimi ve TSAL6200 akımı   •   Manchester 10 kbit/s</text>
+<text x="1530" y="79" text-anchor="end" font-size="23" font-weight="700" fill="#087366" letter-spacing="1.6">TX   /   GEÇİCİ REJİM</text>
+<text x="1530" y="128" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >ngspice 47   /   27 °C</text>
+<path d="M58 163H1530" stroke="#9bb0bf" stroke-width="1.5" fill="none" />
+<path d="M151 210h43" stroke="#185b9b" stroke-width="5" fill="none" />
+<text x="211" y="218" text-anchor="start" font-size="24" font-weight="700" fill="#185b9b" >PB4   (V)</text>
+<text x="1530" y="218" text-anchor="end" font-size="24" font-weight="700" fill="#435e72" >Yarım bit süresi   50 µs</text>
+<rect x="151" y="250" width="1379" height="205" fill="#f8fbfd" stroke="#cbd8e1" stroke-width="1.6"/>
+<path d="M151.0 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M265.91666666666663 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M380.8333333333333 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M495.75 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M610.6666666666666 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M725.5833333333334 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M840.5 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M955.4166666666667 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M1070.3333333333333 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M1185.25 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M1300.1666666666667 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M1415.0833333333333 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M1530.0 250V455" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<path d="M151 432.22222222222223H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="440.22222222222223" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >0,0</text>
+<path d="M151 382.1111111111111H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="390.1111111111111" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >1,1</text>
+<path d="M151 332.0H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="340.0" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >2,2</text>
+<path d="M151 281.8888888888889H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="289.8888888888889" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >3,3</text>
+<path d="M151.00,432.22 265.92,432.22 266.07,281.89 495.75,281.89 495.90,432.22 725.58,432.22 725.75,281.89 955.42,281.89 955.57,432.22 1185.25,432.22 1185.41,281.89 1415.08,281.89 1415.23,432.22 1530.00,432.22 1530.00,432.22" stroke="#185b9b" stroke-width="4" fill="none" />
+<path d="M151 527h43" stroke="#087366" stroke-width="5" fill="none" />
+<text x="211" y="535" text-anchor="start" font-size="24" font-weight="700" fill="#087366" >I_LED   (mA)</text>
+<text x="1530" y="535" text-anchor="end" font-size="24" font-weight="700" fill="#087366" >Tepe akımı   75,76 mA</text>
+<rect x="151" y="567" width="1379" height="293" fill="#f8fbfd" stroke="#cbd8e1" stroke-width="1.6"/>
+<path d="M151.0 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="151.0" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >0</text>
+<path d="M265.91666666666663 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="265.91666666666663" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >50</text>
+<path d="M380.8333333333333 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="380.8333333333333" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >100</text>
+<path d="M495.75 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="495.75" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >150</text>
+<path d="M610.6666666666666 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="610.6666666666666" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >200</text>
+<path d="M725.5833333333334 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="725.5833333333334" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >250</text>
+<path d="M840.5 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="840.5" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >300</text>
+<path d="M955.4166666666667 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="955.4166666666667" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >350</text>
+<path d="M1070.3333333333333 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="1070.3333333333333" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >400</text>
+<path d="M1185.25 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="1185.25" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >450</text>
+<path d="M1300.1666666666667 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="1300.1666666666667" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >500</text>
+<path d="M1415.0833333333333 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="1415.0833333333333" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >550</text>
+<path d="M1530.0 567V860" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="1530.0" y="899" text-anchor="middle" font-size="23" font-weight="400" fill="#435e72" >600</text>
+<path d="M151 843.7222222222222H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="851.7222222222222" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >0</text>
+<path d="M151 778.6111111111111H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="786.6111111111111" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >20</text>
+<path d="M151 713.5H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="721.5" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >40</text>
+<path d="M151 648.3888888888889H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="656.3888888888889" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >60</text>
+<path d="M151 583.2777777777778H1530" stroke="#cbd8e1" stroke-width="1.5" fill="none" />
+<text x="131" y="591.2777777777778" text-anchor="end" font-size="23" font-weight="400" fill="#435e72" >80</text>
+<path d="M151.00,843.72 265.94,843.72 266.12,599.46 266.35,598.25 266.67,597.68 267.11,597.39 267.84,597.23 269.57,597.17 288.78,597.16 495.85,597.25 496.18,598.60 496.38,600.47 496.47,603.10 496.50,606.37 496.61,843.72 496.70,843.70 497.45,843.72 551.48,843.72 725.60,843.72 725.62,843.31 725.77,599.62 726.02,598.23 726.34,597.68 726.80,597.38 727.56,597.22 729.38,597.17 753.40,597.16 955.52,597.25 955.84,598.60 956.05,600.47 956.14,603.10 956.16,606.37 956.28,843.72 956.37,843.70 957.11,843.72 1011.15,843.72 1185.27,843.72 1185.28,843.31 1185.44,599.62 1185.69,598.23 1186.01,597.68 1186.47,597.38 1187.23,597.22 1189.04,597.17 1213.06,597.16 1415.19,597.25 1415.51,598.60 1415.72,600.47 1415.81,603.10 1415.83,606.37 1415.95,843.72 1416.03,843.70 1416.78,843.72 1470.82,843.72 1530.00,843.72 1530.00,843.72" stroke="#087366" stroke-width="4" fill="none" />
+<text x="151" y="965" text-anchor="start" font-size="24" font-weight="700" fill="#142c42" >Zaman (µs)</text>
+<text x="1530" y="965" text-anchor="end" font-size="24" font-weight="400" fill="#435e72" >İletimde V_CE = 0,122 V    •    Görev oranı %50</text>
+</svg>

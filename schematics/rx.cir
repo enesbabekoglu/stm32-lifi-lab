@@ -1,0 +1,77 @@
+Li-Fi RX | NUCLEO-L011K4 | 10 kbit/s | ngspice
+* CN4-14: +3V3, CN4-2 and CN3-4: GND, CN4-12: ADC (A0/PA0).
+VDD vdd 0 3.3
+R_D1 vdd vmid 10k
+R_D2 vmid 0 10k
+C_mid vmid 0 10u
+C_mid2 vmid 0 100n
+C_dec vdd 0 100n
+
+* D1 BPW34. Positive photocurrent flows from cathode to anode.
+* IEEE 802.3 Manchester, repeating bits 10: LH HL (50 us per chip).
+D1 0 tia_in BPW34
+.model BPW34 D(Is=2n N=1.5)
+Cj tia_in 0 33p
+Cboard tia_in 0 5p
+Iamb tia_in 0 SIN(5u 1u 100)
+Iph tia_in 0 AC 1u PULSE(0 10u 50u 20n 20n 99.98u 200u)
+
+* MCP6022: +IN -IN VDD VSS OUT. B: 5 6 8 4 7. A: 3 2 8 4 1.
+XU2B vmid tia_in vdd 0 tia_out RR10M
+R_F tia_in tia_out 22k
+C_F tia_in tia_out 47p
+C_HPF tia_out hpf 100n
+R_HPF hpf vmid 4.7k
+XU2A hpf ina_minus vdd 0 outa RR10M
+R1 vmid ina_minus 10k
+* R2 ve R3: paralel iki 100 kOhm = 50 kOhm, kazanc 1 + 50k/10k = 6.
+R2 ina_minus outa 100k
+R3 ina_minus outa 100k
+R_ADC outa adc 1k
+C_ADC adc 0 1n
+
+* Single dominant pole: A0 = 100k, fp = 100 Hz, GBW = 10 MHz.
+.subckt RR10M plus minus vp vn out
+Ccm1 plus vn 6p
+Ccm2 minus vn 6p
+Cdiff plus minus 3p
+Eol drive vn plus minus 100k
+Rp drive pole 1k
+Cp pole vn 1.59154943u
+Bbuf out vn V=max(0,min(V(vp,vn),V(pole,vn)))
+.ends RR10M
+
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=10
+tran 0.1u 10m
+meas tran bias avg v(vmid) from=9m to=10m
+meas tran tia_pp pp v(tia_out) from=9m to=10m
+meas tran hpf_pp pp v(hpf) from=9m to=10m
+meas tran adc_pp pp v(adc) from=9m to=10m
+* Sample the centres of consecutive 100 us plateaus.
+meas tran adc_low find v(adc) at=9.4m
+meas tran adc_high find v(adc) at=9.5m
+let adc_delta = adc_high - adc_low
+print adc_delta
+meas tran rise_time trig v(tia_out) val=1.782 rise=1 targ v(tia_out) val=1.958 rise=1
+wrdata rx_time.dat v(tia_out) v(hpf) v(adc) v(vmid) v(outa)
+ac dec 400 1 10Meg
+let ztia = mag(v(tia_out))/1u
+let hp = mag(v(hpf)/v(tia_out))
+let gain = mag(v(outa,vmid)/v(hpf,vmid))
+let adc_rc = mag(v(adc)/v(outa))
+meas ac rf_5k find ztia at=5k
+meas ac tia_bw when ztia=15556.34919 fall=1
+meas ac hp_fc when hp=0.70710678 rise=1
+meas ac hp_50 find hp at=50
+meas ac hp_100 find hp at=100
+meas ac hp_5k find hp at=5k
+meas ac gain_5k find gain at=5k
+meas ac gain_bw when gain=4.24264069 fall=1
+meas ac adc_fc when adc_rc=0.70710678 fall=1
+wrdata rx_ac.dat ztia hp gain adc_rc
+quit
+.endc
+.end

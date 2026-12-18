@@ -1,0 +1,40 @@
+Li-Fi TX | NUCLEO-L011K4 | 10 kbit/s | ngspice
+* CN4-4: +5V, CN4-2 and CN3-4: GND. CN3-15: D12/PB4.
+* IEEE 802.3 Manchester, repeating bits 10: LH HL (50 us per chip).
+VCC vcc 0 5
+Vdata pb4 0 PULSE(0 3.3 50u 20n 20n 99.98u 200u)
+C1 vcc 0 100u
+C2 vcc 0 100n
+R_B pb4 base 470
+R_BE base 0 10k
+R_LED vcc led_a 47
+D1 led_a led_k TSAL6200
+Q1 led_k base 0 Q2N2222A
+* Approximate 27 C DC LED curve, 1.35 V at 100 mA.
+.model TSAL6200 D(Is=1.794p N=2 Rs=0.7)
+* Generic 2N2222A switching model for ngspice.
+.model Q2N2222A NPN(Is=14.34f Bf=255.9 Vaf=74.03 Ikf=0.2847
++ Ise=14.34f Ne=1.307 Br=6.092 Var=12.5 Ikr=0.1 Rb=10 Rc=1
++ Cje=22.01p Vje=0.75 Mje=0.377 Cjc=7.306p Vjc=0.75 Mjc=0.3416
++ Tf=411.1p Tr=46.91n Xtf=3 Vtf=1.7 Itf=0.6)
+.control
+set wr_singlescale
+set wr_vecnames
+set numdgt=10
+tran 10n 600u
+let iled = (v(vcc)-v(led_a))/47
+let ib = (v(pb4)-v(base))/470-v(base)/10000
+let vf = v(led_a,led_k)
+let pr = iled*iled*47
+meas tran ipeak max iled
+meas tran ion find iled at=100u
+meas tran ib_on find ib at=100u
+meas tran vbe find v(base) at=100u
+meas tran vce find v(led_k) at=100u
+meas tran vf_on find vf at=100u
+meas tran ppeak max pr
+meas tran pavg avg pr from=0 to=600u
+wrdata tx_time.dat v(pb4) iled v(led_k) ib
+quit
+.endc
+.end

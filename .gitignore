@@ -1,0 +1,25 @@
+# --- Bağımlılıklar ve derleme çıktıları ---
+node_modules/
+web/dist/
+firmware/build/
+firmware/.toolchain/
+
+# --- Telif hakkı üçüncü taraflara ait görseller ve ödev belgesi (yalnızca yerel referans) ---
+reference/
+docs/malzeme_katalogu.png
+
+# --- Sistem ve editör dosyaları ---
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.vscode/
+.idea/
+*.swp
+~$*
+
+# --- Anlatım videosu ve Shorts (senaryo, ses, araçlar, film motoru, çıktılar): yalnızca yerelde ---
+video/
+web/film.html
+web/film/
+web/src/film/
